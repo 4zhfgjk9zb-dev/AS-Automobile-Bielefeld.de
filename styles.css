@@ -705,3 +705,7 @@ h1,h2,h3,p{margin-top:0}.hero h1{font-size:clamp(3rem,6vw,5.2rem);line-height:.9
 .mobile-reviews-rating{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
 .mobile-reviews-summary a{color:#164b70;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){.mobile-reviews-summary{flex-direction:column;gap:9px;padding:18px}}
+
+/* Startbild: Fassade statt Pflastervorplatz betonen */
+.hero-bg{object-position:35% 24%}
+@media (max-width:650px){.hero-bg{object-position:43% 24%}}
