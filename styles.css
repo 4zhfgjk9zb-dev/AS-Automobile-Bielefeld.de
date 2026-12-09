@@ -709,3 +709,13 @@ h1,h2,h3,p{margin-top:0}.hero h1{font-size:clamp(3rem,6vw,5.2rem);line-height:.9
 /* Startbild: Fassade statt Pflastervorplatz betonen */
 .hero-bg{object-position:35% 24%}
 @media (max-width:650px){.hero-bg{object-position:43% 24%}}
+
+/* Smartphone: Autohausfoto separat vor dem Inhalt */
+@media (max-width:700px){
+  #start.hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;}
+  #start .hero-bg{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:35% 35%;flex:none;}
+  #start .hero-overlay{display:none;}
+  #start .hero-content{min-height:0;padding:26px 0 32px;}
+  #start .hero-brand-lockup{width:min(78vw,350px);}
+  #start .hero-actions{margin-top:12px;}
+}
